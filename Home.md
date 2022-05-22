@@ -1,1 +1,1 @@
-Welcome to the hass-config-public wiki!
+Welcome to the knowledge base for my Home Assistant Configurations!
