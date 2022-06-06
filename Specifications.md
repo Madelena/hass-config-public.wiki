@@ -6,6 +6,9 @@
 - Corsair 128GB SSD
   - [StarTech.com SATA to USB Cable](https://www.amazon.com/gp/product/B00HJZJI84/)
 - ConBee II - ZigBee Dongle
+- Gateways
+  - Insteon hub
+  - Philips Hue hub
 
 ## Ecosystem
 
