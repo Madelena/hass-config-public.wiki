@@ -41,7 +41,7 @@
   * nVidia Shield TV
   * Google Chromecast TV
   * Yamaha MusicCast receiver
-  * Amazon Alexa devices
+  * Amazon Echo Link
   * Bang & Olufsen BeoPlay speakers
 * Maintenance
   * iRobot Roomba
