@@ -9,6 +9,11 @@
 
 ## Ecosystem
 
+* Viewscreens (["Showxatings"](https://www.reddit.com/r/TheExpanse/comments/94oofn/what_does_showxating_mean/))
+  * Windows 10 PCs with touch screens
+  * ESPHome with Waveshare ePaper display
+  * Android phones
+  * Raspberry Pi and stretched bar display using HA REST API
 * Lights
   * Philips Hue bulbs and light strips
   * Insteon bulbs
