@@ -15,8 +15,10 @@
 * Viewscreens (["Showxatings"](https://www.reddit.com/r/TheExpanse/comments/94oofn/what_does_showxating_mean/))
   * Windows 10 PCs with touch screens
   * ESPHome with Waveshare ePaper display
-  * Android phones
+  * Android phones and tablets
   * Raspberry Pi and stretched bar display using HA REST API
+  * Amazon Echo Show 8
+  * Nabaztag
 * Lights
   * Philips Hue bulbs and light strips
   * Insteon bulbs
