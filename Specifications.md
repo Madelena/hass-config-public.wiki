@@ -65,6 +65,7 @@ Only notable ones are listed.
 * Dyson Local
 * FAA Delays
 * Favicon
+* [Feedparser](https://github.com/custom-components/feedparser/blob/master/README.md)
 * Glances
 * OpenSky Network - for tracking airplanes flying above me
 * MQTT
@@ -90,6 +91,7 @@ Only notable ones are listed.
   * NYC 311 for parking suspensions
 * PANYNJ for bridges and tunnels traffic
 * Reddit
+* [RocketLaunch.live](https://fdo.rocketlaunch.live/json/launches/next/5)
 * Twitter
 * WeatherUnderground.com Radar Map
 
@@ -112,4 +114,4 @@ Only notable ones are listed.
 ## Add-On Repositories
 
 * https://github.com/Poeschl/Hassio-Addons
-
+* https://github.com/esphome/hassio
