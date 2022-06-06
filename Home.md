@@ -80,12 +80,6 @@ button_card_templates: !include cards/button_card_templates.yaml
 apexcharts_card_templates: !include cards/apexcharts_card_templates.yaml
 ```
 
-## Hardware
-
-- Raspberry Pi 4 - 4GB RAM
-- Corsair 128GB SSD
-- ConBee
-
 ## Tools Used
 
 - Code Server Add-On for HA
