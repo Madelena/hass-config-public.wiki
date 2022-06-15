@@ -42,7 +42,6 @@
   * Google Chromecast TV
   * Yamaha MusicCast receiver
   * Amazon Echo Link
-  * Bang & Olufsen BeoPlay speakers
 * Maintenance
   * iRobot Roomba
   * Aqara leak sensors
@@ -53,34 +52,46 @@
 * Misc
   * Ikea Tradfri ZigBee signal repeaters
 
-## Integrations
+## Native Integrations
 
 Only notable ones are listed.
 
-* Adaptive Lighting
-* Alexa Media Player
-* Anniversaries - for tracking how long I've been on Earth
-* Browser Mod
 * CityBikes - for NYC Citibike station data
-* Dyson Local
 * FAA Delays
-* Favicon
-* [Feedparser](https://github.com/custom-components/feedparser/blob/master/README.md)
 * Glances
 * OpenSky Network - for tracking airplanes flying above me
 * MQTT
 * Network UPS Tools
 * OctoPrint
 * SQL
-* Thermal Comfort - for building the Psychrometry Chart
 * Tomorrow.io
-* Too Good To Go - for tracking local store food surplus
 * Waze Travel Time - for tracking local traffic intensity
-* World's Air Quality Index
 * ZHA - not Zaha Hadid Architects, but ZigBee for Home Assistant
 
-## REST APIs
+### Custom integrations
+- [Adaptive Lighting](https://github.com/basnijholt/adaptive-lighting) by @basnijholt, @RubenKelevra
+- [Alexa Media Player](https://github.com/custom-components/alexa_media_player) by @alandtse, @keatontaylor
+- [Anniversaries](https://github.com/pinkywafer/Anniversaries) by @pinkywafer
+- [Browser Mod](https://github.com/thomasloven/hass-browser_mod) by 
+- [Car Wash](https://github.com/Limych/ha-car_wash) by @Limych
+- [Feedparser](https://github.com/custom-components/feedparser) by @iantrich
+- [Generate Readme](https://github.com/custom-components/readme) by @ludeeus
+- [Gtfs Realtime](https://github.com/zacs/ha-gtfs-rt) by @zacs
+- [HACS](https://github.com/hacs/integration) by @ludeeus
+- [Hass Favicon](https://github.com/thomasloven/hass-favicon) by 
+- [Hass.Agent Mediaplayer](https://github.com/LAB02-Research/HASS.Agent-MediaPlayer) by @LAB02-Admin
+- [Hass.Agent Notifier](https://github.com/LAB02-Research/HASS.Agent-Notifier) by @LAB02-Admin
+- [Ics Calendar (Icalendar)](https://github.com/franc6/ics_calendar) by @franc6
+- [Multiscrape](https://github.com/danieldotnl/ha-multiscrape) by @danieldotnl
+- [Nws Alerts](https://github.com/finity69x2/nws_alerts) by @finity69x2
+- [Nyc 311 Public Services Calendar](https://github.com/elahd/ha-nyc311) by @elahd
+- [Power Calculation](https://github.com/bramstroker/homeassistant-powercalc) by @bramstroker
+- [Skyfield Panel With Sun, Moon, And Planets](https://github.com/partofthething/ha_skyfield) by 
+- [Thermal Comfort](https://github.com/dolezsa/thermal_comfort) by @dolezsa
+- [Toogoodtogo](https://github.com/Chouffy/home_assistant_tgtg) by @chouffy
+- [World'S Air Quality Index](https://github.com/pawkakol1/worlds-air-quality-index) by @pawkakol1
 
+## REST APIs
 * Bing Maps for local traffic map
 * Goodservice.io / The Weekendest for NYC Subway stats
 * Last.fm
@@ -95,23 +106,68 @@ Only notable ones are listed.
 * Twitter
 * WeatherUnderground.com Radar Map
 
-## Frontend Modules
-
+### Lovelace Modules
+- [Apexcharts Card](https://github.com/RomRider/apexcharts-card)
+- [Auto Entities](https://github.com/thomasloven/lovelace-auto-entities)
+- [Bar Card](https://github.com/custom-cards/bar-card)
+- [Button Card](https://github.com/custom-cards/button-card)
+- [Canary](https://github.com/jcwillox/lovelace-canary)
+- [Card Mod](https://github.com/thomasloven/lovelace-card-mod)
+- [Card Tools](https://github.com/thomasloven/lovelace-card-tools)
+- [Circle Sensor Card](https://github.com/custom-cards/circle-sensor-card)
+- [Decluttering Card](https://github.com/custom-cards/decluttering-card)
+- [Fold Entity Row](https://github.com/thomasloven/lovelace-fold-entity-row)
+- [Ha Floorplan](https://github.com/ExperienceLovelace/ha-floorplan)
+- [Harmony Card](https://github.com/sbryfcz/harmony-card)
+- [History Explorer Card](https://github.com/alexarch21/history-explorer-card)
+- [Kiosk Mode](https://github.com/maykar/kiosk-mode)
+- [Layout Card](https://github.com/thomasloven/lovelace-layout-card)
+- [List Card](https://github.com/iantrich/list-card)
+- [Logbook Card](https://github.com/royto/logbook-card)
+- [Lovelace Animated Background](https://github.com/Villhellm/lovelace-animated-background)
+- [Lovelace Card Templater](https://github.com/gadgetchnnel/lovelace-card-templater)
+- [Lovelace Home Feed Card](https://github.com/gadgetchnnel/lovelace-home-feed-card)
+- [Lovelace Media Art Background](https://github.com/TheLastProject/lovelace-media-art-background)
+- [Lovelace Swipe Navigation](https://github.com/maykar/lovelace-swipe-navigation)
+- [Mini Climate Card](https://github.com/artem-sedykh/mini-climate-card)
+- [Mini Graph Card](https://github.com/kalkih/mini-graph-card)
+- [Mini Media Player](https://github.com/kalkih/mini-media-player)
+- [More Info Card](https://github.com/thomasloven/lovelace-more-info-card)
+- [Multiple Entity Row](https://github.com/benct/lovelace-multiple-entity-row)
+- [Mushroom](https://github.com/piitaya/lovelace-mushroom)
+- [Sankey Chart Card](https://github.com/MindFreeze/ha-sankey-chart)
+- [Slider Button Card](https://github.com/mattieha/slider-button-card)
+- [State Switch](https://github.com/thomasloven/lovelace-state-switch)
+- [Sun Card](https://github.com/AitorDB/home-assistant-sun-card)
+- [Swipe Card](https://github.com/bramkragten/swipe-card)
+- [Template Entity Row](https://github.com/thomasloven/lovelace-template-entity-row)
+- [Uptime Card](https://github.com/dylandoamaral/uptime-card)
+- [Vacuum Card](https://github.com/denysdovhan/vacuum-card)
+- [Weather Chart Card](https://github.com/Yevgenium/weather-chart-card)
 
 ## Add-Ons
 
 Only notable ones are listed.
 
-* Studio Code Server
-* MariaDB
-* ESPHome
-* AirCast
-* Google Drive Backup
-* Glances
-* Network UPS Tools
-* Node-RED
+- AdGuard Home
+- AirCast
+- ESPHome
+- Glances
+- Home Assistant Google Drive Backup
+- InfluxDB
+- MariaDB
+- Mosquitto broker
+- Network UPS Tools
+- Node-RED
+- Studio Code Server
+- Terminal & SSH
 
 ## Add-On Repositories
 
 * https://github.com/Poeschl/Hassio-Addons
 * https://github.com/esphome/hassio
+* https://github.com/bvlaicu/home-assistant-addons
+* https://esphome.io
+* https://github.com/zigbee2mqtt/hassio-zigbee2mqtt
+* https://github.com/sabeechen/hassio-google-drive-backup
+
