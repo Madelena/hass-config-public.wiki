@@ -28,34 +28,6 @@ This also acts as a demo and example of what the Metrology theme is capable of.
 - Summary Sentences for NUI
   - Intelligible sentences composed by aggregating data for use on page summaries and voice assistants
 
-## Views and Cards
-
-### Main Dashboard
-- Summary
-  - USS Strawberry Fields
-- Network
-  - Network Rail Map
-- Energy
-  - Sankey Chart
-- Light
-- Maintenance
-  - Chore List
-- Environment
-  - Psychrometry Chart
-  - Climate + Forecast Chart
-- Neighborhood
-  - Transit
-  - Traffic
-  - Weather
-- Me
-  - Last.fm Music
-- Astrometrics
-
-### My Machines
-- Unison
-- Genesis
-- Terpsichora
-- Printers
 
 
 ## How to install
