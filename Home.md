@@ -16,6 +16,8 @@ This also acts as a demo and example of what the Metrology theme is capable of.
 
 ![HA Config - Summary](https://user-images.githubusercontent.com/4341881/173772319-907d6821-b96c-4d07-96d0-c0fd02efe2b6.png)
 
+[View all the dashboards](https://github.com/Madelena/hass-config-public/wiki/Views-and-Cards)
+
 ## Features
 
 - Data Visualizations
@@ -45,6 +47,7 @@ A few requisities will help you use these codes:
 - layout-mod
 - mini-graph-card
 - apexcharts-card
+- [View the full list](https://github.com/Madelena/hass-config-public/wiki/Specifications)
 
 ### Template libraries
 
