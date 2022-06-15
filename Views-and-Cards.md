@@ -45,7 +45,7 @@ Monitor my health and other personal stuff. Featuring Last.fm album art visualiz
 #### Astrometrics
 Monitor the solar system.
 
-### My Machines
+### My Machines Dashboard
 - Unison
 - Genesis
 - Terpsichora
@@ -54,3 +54,5 @@ Monitor the solar system.
 ### Menu for HASS.Agent
 ![HASS Agent Tray Menu](https://user-images.githubusercontent.com/4341881/173772123-2aa1649f-5e09-40f7-8c2b-19a11341344c.png)
 
+### Rooms Dashboard
+Monitor individual rooms by showing and rearranging the same cards from the main dashboard.
