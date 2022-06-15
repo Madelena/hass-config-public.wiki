@@ -14,6 +14,8 @@ It uses Metro design system to reduce visual clutter, create a sense of visual h
 
 This also acts as a demo and example of what the Metrology theme is capable of.
 
+![HA Config - Summary](https://user-images.githubusercontent.com/4341881/173772319-907d6821-b96c-4d07-96d0-c0fd02efe2b6.png)
+
 ## Features
 
 - Data Visualizations
