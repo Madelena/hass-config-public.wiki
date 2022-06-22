@@ -32,8 +32,24 @@ Data is beautiful! Data in HA is used to render some unique, eye-catching, and i
   <tr>
     <td width="33%">Psychrometry Chart</td>
     <td width="33%">Weather History + Forecast Chart</td>
+    <td width="33%">Last.fm Music Charts</td>
   </tr>
 </table>
+
+Additional visualizations are embedded from third-party sources.
+
+<table>
+  <tr>
+    <td width="33%">The Weekendest Subway Map</td>
+    <td width="33%">Bing Traffic Static Map</td>
+    <td width="33%">Weather Underground Radar Map</td>
+  </tr>
+  <tr>
+    <td width="33%">jsOrrery Solar System Map</td>
+    <td width="33%">Astropheric Weather Chart</td>
+  </tr>
+</table>
+
 
 ### Responsive Design
 Grid reflows depending on screen width and device type.
