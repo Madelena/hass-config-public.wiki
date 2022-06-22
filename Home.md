@@ -10,7 +10,9 @@ This is a redacted version of the dashboard configuration for my personal instan
 
 ## Design Principles
 
-The design is based on the principle that *data is beautiful*. The dashboard is information dense - it is designed to maximize the amount of information displayed without additional user interactions. Information is not hidden or tucked away from view, but is shown in its full glory for those who like to read data.
+The design is based on the principle that *data is beautiful*.
+
+The dashboard is intentionally dense with information. It is designed to maximize the amount of information displayed without additional user interactions. Information is not hidden or tucked away from view but is instead shown in its full glory for those who love to gawk at data.
 
 It uses my own [Metrology theme](https://github.com/Madelena/Metrology-for-Hass), based on Metro design system, to reduce visual clutter, create a sense of visual hierarchy, and focus on the data.
 
