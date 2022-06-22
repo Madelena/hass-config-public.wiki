@@ -12,7 +12,9 @@ This is a redacted version of the dashboard configuration for my personal instan
 
 The design is based on the principle that *data is beautiful*.
 
-Contrary to conventional UX design, the dashboard is intentionally dense with information and not minimalist, because it is designed for only one power user: me. My goal is to create a sense of awareness of my surroundings and my resources through information first, and to conveniently control all aspects of my living space second.
+Contrary to conventional UX design, the dashboard is intentionally dense with information and not minimalist, because it is designed for only one power user: me.
+
+My goal is to create a sense of awareness of my surroundings and my resources through information, while my second priority is to be able to control and fine-tune all aspects of my living space. This is not designed for convenience since I already have physical buttons and switches for such purpose.
 
 The dashboard is designed to maximize the amount of information displayed without additional user interactions, acting as an ambient display in the background. Information is not hidden or tucked away from view but is instead shown in its full glory for those who love to look at real-time data visualizations.
 
