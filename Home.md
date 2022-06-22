@@ -24,7 +24,13 @@ It uses my own [Metrology theme](https://github.com/Madelena/Metrology-for-Hass)
 
 ![HA Config - Summary](https://user-images.githubusercontent.com/4341881/173772319-907d6821-b96c-4d07-96d0-c0fd02efe2b6.png)
 
-[View all the dashboards](https://github.com/Madelena/hass-config-public/wiki/Views-and-Cards)
+The dashboard is designed to maximize the amount of information displayed without additional user interactions, acting as an ambient display in the background. Information is not hidden or tucked away from view but is instead shown in its full glory for those who love to look at real-time data visualizations.
+
+Animation is toned down so that it still feels responsive but not distracting. Colors are used to draw attention to things that I need to attend to, and the monochromatic color scheme keeps the visual priority clear. The wireframe aesthetic for illustrations and flat icons keeps visual noise to the minimum.
+
+It uses my own [Metrology theme](https://github.com/Madelena/Metrology-for-Hass), based on Metro design system, to reduce visual clutter, create a sense of visual hierarchy, and focus on the data.
+
+[View all the dashboards here.](https://github.com/Madelena/hass-config-public/wiki/Views-and-Cards)
 
 ## Features
 
