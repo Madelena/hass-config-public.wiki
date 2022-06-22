@@ -8,6 +8,16 @@ This is a redacted version of the dashboard configuration for my personal instan
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/madelena)
 
+## Table of Contents
+
+- [Design Principles](#design-principles)
+- [Screenshots Tour ↗](https://github.com/Madelena/hass-config-public/wiki/Views-and-Cards)
+- [Features](#features)
+- [How to Install](#how-to-install)
+- [Specifications ↗](https://github.com/Madelena/hass-config-public/wiki/Specifications) - Hardware, Ecosystem, List of Integrations, etc.
+- [Tools Used](#tools-used)
+- [Credits](#credits)
+
 ## Design Principles
 
 The design is based on the principle that *data is beautiful*.
