@@ -12,7 +12,11 @@ This is a redacted version of the dashboard configuration for my personal instan
 
 The design is based on the principle that *data is beautiful*.
 
-The dashboard is intentionally dense with information. It is designed to maximize the amount of information displayed without additional user interactions. Information is not hidden or tucked away from view but is instead shown in its full glory for those who love to look at real-time data visualizations.
+Contrary to conventional UX design, the dashboard is intentionally dense with information and not minimalist, because it is designed for only one user: me. My goal is to create a sense of awareness of my surroundings and my resources through information first, and to conveniently control all aspects of my living space second.
+
+The dashboard is designed to maximize the amount of information displayed without additional user interactions, acting as an ambient display in the background. Information is not hidden or tucked away from view but is instead shown in its full glory for those who love to look at real-time data visualizations.
+
+Animation is toned down so that it still feels responsive but not distracting. Colors are used to draw attention to things that I need to attend to, and the monochromatic color scheme keeps the visual priority clear. The wireframe aesthetic for illustrations and flat icons keeps visual noise to the minimum.
 
 It uses my own [Metrology theme](https://github.com/Madelena/Metrology-for-Hass), based on Metro design system, to reduce visual clutter, create a sense of visual hierarchy, and focus on the data.
 
