@@ -20,17 +20,39 @@ This also acts as a demo and example of what the Metrology theme is capable of.
 
 ## Features
 
-- Data Visualizations
-  - Data is beautiful! Data in HA is used to render some unique, eyecatching, and informative graphs as the visual focus of each page.
-- Responsive Design
-  - Grid reflows depending on screen width and device type
-- Live Tiles
-  - Perfectly sized squares to stack and fit together
-  - Functional Animations: Animated only to display new, changing, or multiple pieces of information with the right level of subtlety to catch the right amount of attention. No silly extraneous or distracting animations like spinning fans.
-  - Variations based on states
-  - Multiple layouts depending on information type
-- Summary Sentences for NUI
-  - Intelligible sentences composed by aggregating data for use on page summaries and voice assistants
+### Data Visualizations
+Data is beautiful! Data in HA is used to render some unique, eye-catching, and informative graphs as the visual focus of each page.
+
+<table>
+  <tr>
+    <td width="33%">Axonometric Floor Plan</td>
+    <td width="33%">Network Rail Map</td>
+    <td width="33%">Energy Use Sankey Diagram</td>
+  </tr>
+  <tr>
+    <td width="33%">Psychrometry Chart</td>
+    <td width="33%">Weather History + Forecast Chart</td>
+  </tr>
+</table>
+
+### Responsive Design
+Grid reflows depending on screen width and device type.
+
+### Live Tiles
+
+<table>
+  <tr>
+    <td width="50%">Perfect square grid with tiles in all sizes</td>
+    <td width="50%">Rotating cube animation to subtly catch the right amount of attention</td>
+  </tr>
+  <tr>
+    <td width="50%">Variations based on states</td>
+    <td width="50%">Layouts for cameras, pictures, media players, etc.</td>
+  </tr>
+</table>
+
+### Summary Sentences for NUI
+Intelligible sentences are composed using a ton of templates by aggregating data from multiple sources. Great for page summaries and voice assistants.
 
 
 
