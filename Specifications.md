@@ -1,5 +1,3 @@
-# Specifications
-
 ## Hardware ("Unison")
 
 - [Raspberry Pi 4 Model B 640bit - 4G RAM - with Aluminum Alloy Case](https://www.amazon.com/gp/product/B083XH138X)
