@@ -6,6 +6,8 @@ This is a redacted version of my personal dashboard configuration for [Home Assi
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/madelena)
 
+**✨ Thank you @legovaer and @pbohannon for your generous support! ✨**
+
 ## Table of Contents
 
 - [Design Principles](#design-principles)
