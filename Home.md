@@ -85,6 +85,20 @@ Grid reflows depending on screen width and device type.
   </tr>
 </table>
 
+### Contextual Showxatings
+Show the right amount of information in the right context.
+
+<table>
+  <tr>
+    <td width="50%">![Overview](https://user-images.githubusercontent.com/4341881/176365452-1e027b60-142e-4263-927b-b97c324edfd0.jpeg)An e-Paper display using ESPHome shows just what is needed before heading outside.</td>
+    <td width="50%">A stretched bar LCD display running a custom server works as an ambient clock.</td>
+  </tr>
+  <tr>
+    <td width="50%">An always-on display with the Maximalist Dashboard works as a command center of the home.</td>
+    <td width="50%">An Amazon Echo Show showing a simplified dashboard makes it easy to mark chores as done.</td>
+  </tr>
+</table>
+
 ### Summary Sentences for NUI
 Intelligible sentences are composed using a ton of templates by aggregating data from multiple sources. Great for page summaries and voice assistants.
 
