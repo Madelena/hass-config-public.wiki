@@ -11,12 +11,12 @@
 ## Ecosystem
 
 * Viewscreens (["Showxatings"](https://www.reddit.com/r/TheExpanse/comments/94oofn/what_does_showxating_mean/))
-  * Windows 10 PCs with touch screens
-  * ESPHome with Waveshare ePaper display
-  * Android phones and tablets
+  * Windows 10 PCs with touch screens showing HA on Edge browser
+  * [ESPHome with Waveshare ePaper display](https://github.com/Madelena/esphome-weatherman-dashboard)
+  * Android phones using HA Companion
   * Raspberry Pi and stretched bar display using HA REST API
-  * Amazon Echo Show 8
-  * Nabaztag
+  * Amazon Echo Show 8 showing HA on Silk browser
+  * Android tablets using HomeHabit app
 * Lights
   * Philips Hue bulbs and light strips
   * Insteon bulbs
