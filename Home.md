@@ -38,7 +38,7 @@ It uses my own [Metrology theme](https://github.com/Madelena/Metrology-for-Hass)
 
 ## Features
 
-### Data Visualizations
+### Data Visualizations - Make it Beautiful
 Data is beautiful! Data in HA is used to render some unique, eye-catching, and informative graphs as the visual focus of each page.
 
 <table>
@@ -69,10 +69,10 @@ Additional visualizations are embedded from third-party sources.
 </table>
 
 
-### Responsive Design
+### Responsive Design - Make it Versatile
 Grid reflows depending on screen width and device type.
 
-### Live Tiles
+### Live Tiles - Make it Tidy
 
 <table>
   <tr>
@@ -85,12 +85,12 @@ Grid reflows depending on screen width and device type.
   </tr>
 </table>
 
-### Contextual Showxatings
+### Contextual Showxatings - Make it Handy
 Show the right amount of information in the right context.
 
 <table>
   <tr>
-    <td width="50%">![Overview](https://user-images.githubusercontent.com/4341881/176365452-1e027b60-142e-4263-927b-b97c324edfd0.jpeg)An e-Paper display using ESPHome shows just what is needed before heading outside.</td>
+    <td width="50%"><img src="https://user-images.githubusercontent.com/4341881/176365452-1e027b60-142e-4263-927b-b97c324edfd0.jpeg"/>An e-Paper display using ESPHome shows just what is needed before heading outside.</td>
     <td width="50%">A stretched bar LCD display running a custom server works as an ambient clock.</td>
   </tr>
   <tr>
@@ -99,7 +99,7 @@ Show the right amount of information in the right context.
   </tr>
 </table>
 
-### Summary Sentences for NUI
+### Summary Sentences for NUI - Make it Direct
 Intelligible sentences are composed using a ton of templates by aggregating data from multiple sources. Great for page summaries and voice assistants.
 
 
