@@ -70,13 +70,20 @@ Additional visualizations are embedded from third-party sources.
 
 <table>
   <tr>
-    <td width="33%">The Weekendest Subway Map</td>
-    <td width="33%">Bing Traffic Static Map</td>
-    <td width="33%">Weather Underground Radar Map</td>
+    <td width="33%" valign="bottom">
+<img src="https://user-images.githubusercontent.com/4341881/176596390-b87e65a5-bee1-4e0d-857e-af085329a067.png"><br/>
+The Weekendest Subway Map</td>
+    <td width="33%" valign="bottom">
+<img src="https://user-images.githubusercontent.com/4341881/176596167-19c31668-02e6-47f6-908a-ee9f9da357b6.png"/><br/>
+Bing Traffic Static Map</td>
+    <td width="33%" valign="bottom"><img src="http://s.w-x.co/staticmaps/wu/wu/wxtype1200_cur/usbgm/animate.png"/><br/>Weather Underground Radar Map</td>
   </tr>
   <tr>
-    <td width="33%">jsOrrery Solar System Map</td>
-    <td width="33%">Astropheric Weather Chart</td>
+    <td width="33%" valign="bottom">
+<img src="https://user-images.githubusercontent.com/4341881/176596556-c96f476b-b750-4d4b-a6a4-9360b1a09509.png"><br/>jsOrrery Solar System Map</td>
+    <td width="33%" valign="bottom">
+<img src="https://user-images.githubusercontent.com/4341881/176596708-ddd33534-d974-4f0e-97c9-c4b9138dd973.png"><br/>
+Astropheric Weather Chart</td>
   </tr>
 </table>
 
