@@ -43,16 +43,28 @@ Data is beautiful! Data in HA is used to render some unique, eye-catching, and i
 
 <table>
   <tr>
-    <td width="33%">Axonometric Floor Plan</td>
-    <td width="33%">Network Rail Map</td>
-    <td width="33%">Energy Use Sankey Diagram</td>
+    <td width="33%" valign="bottom">
+<img alt="HA Dataviz - Axonometric Floor Plan" src="https://user-images.githubusercontent.com/4341881/176595331-a6edadef-ab2c-4927-8c9c-3bbbc1fed213.png"><br/>
+Axonometric Floor Plan</td>
+    <td width="33%" valign="bottom">
+<img width="50%" alt="HA Dataviz - Network Map" src="https://user-images.githubusercontent.com/4341881/176595345-7267d37c-d119-444f-a676-620b132809e5.png"/><br/>
+Network Rail Map</td>
+    <td width="33%" valign="bottom">
+<img alt="HA Dataviz - Energy Sankey" src="https://user-images.githubusercontent.com/4341881/176595367-89c1a694-3270-43ab-80f8-f55119be2910.png"/><br/>
+Energy Use Sankey Diagram</td>
   </tr>
   <tr>
-    <td width="33%">Psychrometry Chart</td>
-    <td width="33%">Weather History + Forecast Chart</td>
-    <td width="33%">Last.fm Music Charts</td>
+    <td width="33%" valign="bottom">
+<img alt="HA Dataviz - Psychrometry Chart" src="https://user-images.githubusercontent.com/4341881/176595376-7f409b71-404b-4d68-afa7-230e5d85eeec.png"/><br/>
+Psychrometry Chart</td>
+    <td width="33%" valign="bottom">
+<img alt="HA Dataviz - Weather History" src="https://user-images.githubusercontent.com/4341881/176595385-9955e68e-c1f5-4334-98fa-88d425236789.png"/><br/>
+Weather History + Forecast Chart</td>
+    <td width="33%" valign="bottom"><img alt="Music Chart" src="https://user-images.githubusercontent.com/4341881/173772638-4140700a-31e6-4c26-821a-2ef0ba24d9c1.jpeg"/><br/>Last.fm Music Charts</td>
   </tr>
 </table>
+
+All visualizations adhere to theme colors and light/dark modes.
 
 Additional visualizations are embedded from third-party sources.
 
