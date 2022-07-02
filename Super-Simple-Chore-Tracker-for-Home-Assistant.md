@@ -14,7 +14,9 @@ Basically, all the logic is handled by the front end. The `button-card`s do the 
 
 ## How to set up your own
 
-First, create your list of chores in a YAML file, such as `chores.yaml`:
+First, install `button-card` to your frontend: https://github.com/custom-cards/button-card
+
+Create the list of chores in a YAML file, such as `chores.yaml`:
 
 ```yaml
 chore_clean_kitchen_sink:     # A unique ID for the chore
