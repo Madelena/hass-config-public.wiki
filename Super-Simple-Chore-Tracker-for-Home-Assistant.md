@@ -48,15 +48,8 @@ chore_clean_kitchen_stove:
 In `configuration.yaml`, include the `chores.yaml` file in `configuration.yaml`:
 
 ```yaml
-input_button chores: !include config/chores.yaml
-input_text chores: !include config/chores.yaml
-```
-
-Note: If you don't have other `input_button:` in your configuration, you will also need to add the lines
-
-```yaml
-input_button:
-input_text:
+input_button: !include config/chores.yaml
+input_text: !include config/chores.yaml
 ```
 
 Then create an automation to put all the chores automatically in a group every time Home Assistant starts:
