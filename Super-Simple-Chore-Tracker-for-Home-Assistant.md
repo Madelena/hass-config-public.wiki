@@ -79,7 +79,12 @@ Then create an automation to put all the chores automatically in a group every t
 
 Validate your configuration in HA Developer Tools, and then reload the YAML configuration for "Input Buttons", "Input Texts", and then once those two are reloaded, reload "Groups, Group Entities, and Notify Services".
 
-Double check that the chores are loaded in the States tab of Developer Tools by searching for the entity `group.chores`. There should be a list of your chores in the attributes of the entity.
+<img width="896" alt="HA Chores - Step 1" src="https://user-images.githubusercontent.com/4341881/177017055-5f69f7b3-d5e1-4e56-8d72-855fb4d0f66e.png">
+
+Double check that the chores are loaded in the States tab of Developer Tools by searching for the entities such as `group.chores`. There should be a list of your chores in the attributes of the entity.
+
+<img width="890" alt="HA Chores - Step 2" src="https://user-images.githubusercontent.com/4341881/177017096-9caed440-7f03-4e83-8c11-b38be0d7141b.png">
+<img width="911" alt="HA Chores - Step 2b" src="https://user-images.githubusercontent.com/4341881/177017099-711ab72c-d4bc-48d9-a146-b61041a894f4.png">
 
 The last steps involve integrating the chores to the front end.
 
