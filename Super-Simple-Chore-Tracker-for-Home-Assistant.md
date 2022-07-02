@@ -6,7 +6,9 @@ Under the Maintenance tab, I kept a list of chores, as shown in the middle colum
 
 I made it the simplest way I could with what I knew back then since I didn't know how to script (and still doesn't).
 
-Here's the thing. Every household has their own 'laws' on how chores should be done. Recurring chores with hard deadlines (every July 1st), which is better handled by a calendar; one time tasks which is better handled by a To Do list; habits which requires a task done within a hard regular interval which is better handled by habit apps; or collaborative chores with multiple people involved which in my opinion a Trello board is better suited. This is for **recurring chores with *soft* deadlines**, as in "X amount of days since it was last done".
+This is designed for **recurring chores with *soft* deadlines**, as in "X amount of days since it was last done".
+
+Here's the thing. Every household has their own 'laws' on when chores should be done, and there isn't a one-size-fits-all chore solution as far as I can find: Recurring chores with hard deadlines (every July 1st), which is better handled by a calendar; one time tasks which is better handled by a To Do list app; habits which requires a task done within a hard regular interval which is better handled by habit apps; or collaborative chores with multiple people involved which in my opinion a Trello board is better suited.
 
 I also don't care who did a chore, so all I needed to know is whether I haven't done a chore for too long. There are no assignees function in this tracker.
 
