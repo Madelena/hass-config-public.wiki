@@ -88,19 +88,24 @@ Add a template for a chore item for `button-card`. Put the following code under 
 ```yaml
 
 chore_card:
+
+  # Set up variables for calculating chore due dates.
   variables:
-    now: '[[[ return new Date() ]]]'
-    last_done: '[[[ return new Date(entity.state) ]]]'
+    now: >-
+      [[[ return new Date() ]]]
+    last_done: >-
+      [[[ return new Date(entity.state) ]]]
     diff: >-
-      [[[ return Math.round((new Date() - new Date(entity.state)) / 1000 /
-      60 / 60 / 24 ) ]]]
+      [[[ return Math.round((new Date() - new Date(entity.state)) / 1000 / 60 / 60 / 24 ) ]]]
     due: >-
-      [[[ return states[entity.entity_id.replace("input_button",
-      "input_text")].state ]]]
+      [[[ return states[entity.entity_id.replace("input_button", "input_text")].state ]]]
+
   triggers_update: all
   show_label: true
   layout: icon_name_state2nd
   size: 24px
+
+  # Show when a chore is due and when it was last done.
   label: |
     [[[
       var doneStr
@@ -115,8 +120,10 @@ chore_card:
         return 'Every ' + variables.due + ' days &bull; Last done ' + doneStr
       } else { return 'As needed &bull; Last done ' + doneStr }
     ]]]
+
+  # Show the chore status as a badge.
   custom_fields:
-    badge: |
+    badge: &field-chore-badge |
       [[[
         if ((variables.diff < 2) && (variables.last_done.getDay() == variables.now.getDay())) { return 'Done' }
         if (variables.due > 0) {
@@ -124,22 +131,29 @@ chore_card:
           if (variables.due < variables.diff + (variables.due / 4)) { return 'To do soon' }
         }
       ]]]
+
   styles:
     card:
       - margin: 4px 0
       - padding: 4px 12px
+
+      # Show a subtle background color depending on the chore status.
       - background-color: |
           [[[
             if ((variables.diff < 2) && (variables.last_done.getDay() == variables.now.getDay())) { return 'rgba(var(--rgb-success-color), .33)' }
             if ((variables.due > 0) && (variables.due < variables.diff)) { return 'rgba(var(--rgb-error-color), .33)' } else {return 'transparent'}
           ]]]
+
     grid:
       - grid-template-columns: min-content 1fr min-content
       - grid-template-areas: '"i n badge" "i s badge" "i l badge"'
+
     img_cell:
       - align-self: middle
       - text-align: start
       - padding: 8px 24px 8px 4px
+
+    # Colorize the icon depending on the chore status.
     icon:
       - color: |
           [[[
@@ -149,15 +163,19 @@ chore_card:
               if (variables.due < variables.diff + (variables.due / 4)) { return 'var(--warning-color)' }
             } else { return 'var(--primary-text-color)' }
           ]]]
+
     name:
       - align-self: middle
       - justify-self: start
       - font-size: var(--body-font-size)
+
     label:
       - align-self: middle
       - justify-self: start
       - font-size: var(--body-font-size)
       - opacity: 0.66
+
+    # Colorize the badge depending on the chore status.  
     custom_fields:
       badge:
         - background: |
@@ -172,16 +190,19 @@ chore_card:
         - text-transform: uppercase
         - border-radius: 2px
         - color: var(--accent-text-color)
+
+  # Short press a chore card to set it as Done.
   tap_action:
     action: call-service
     service: input_button.press
     service_data:
       entity_id: entity
+
+  # Long press a chore card to change the amount of days a chore is due at.
   hold_action:
     action: more-info
     entity: >-
-      [[[ return entity.entity_id.replace("input_button", "input_text")
-      ]]]
+      [[[ return entity.entity_id.replace("input_button", "input_text") ]]]
 ```
 
 Finally, add the list of chores to your dashboard. The `auto-entities` frontend module will make things easier if you have a lot of chores, but is optional.
