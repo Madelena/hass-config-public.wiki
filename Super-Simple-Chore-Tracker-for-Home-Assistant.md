@@ -4,7 +4,11 @@ Under the Maintenance tab, I kept a list of chores, as shown in the middle colum
 
 <img width="284" alt="HA Chores List" src="https://user-images.githubusercontent.com/4341881/176992274-5dc1159f-29c9-46e3-960f-ffd67001b7be.png">
 
-I made it the simplest way I could with what I knew back then since I didn't know how to script (and still doesn't). I also don't care who did a chore, so all I needed to know is whether I haven't done a chore for too long.
+I made it the simplest way I could with what I knew back then since I didn't know how to script (and still doesn't).
+
+Here's the thing. Every household has their own 'laws' on how chores should be done. Recurring chores with hard deadlines (every July 1st), which is better handled by a calendar; one time tasks which is better handled by a To Do list; habits which requires a task done within a hard regular interval which is better handled by habit apps; or collaborative chores with multiple people involved which in my opinion a Trello board is better suited. This is for **recurring chores with *soft* deadlines**, as in "X amount of days since it was last done".
+
+I also don't care who did a chore, so all I needed to know is whether I haven't done a chore for too long. There are no assignees function in this tracker.
 
 Each chore has 4 states: Overdue, To Do Soon, Normal, and Done. When a chore is selected, it will reset the last done time to the current moment, and clear any Overdue or To Do Soon status and replace it with Done until the end of the day.
 
@@ -185,3 +189,5 @@ Finally, add the list of chores to your dashboard. The `auto-entities` frontend 
 ```
 
 Refresh your dashboard, and your chore list is complete.
+
+## How to set up a summary of chores
