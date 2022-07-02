@@ -12,11 +12,15 @@ Here's the thing - a little bit on the natures of chores. Every household has th
 
 I also don't care who did a chore, so all I needed to know is whether I haven't done a chore for too long. There are no assignees function in this tracker.
 
-Each chore has 4 states: Overdue, To Do Soon, Normal, and Done. When a chore is selected, it will reset the last done time to the current moment, and clear any Overdue or To Do Soon status and replace it with Done until the end of the day.
-
 ## How it works
 
 Basically, all the logic is handled by the front end. The `button-card`s do the date calculations of whether a task is due or not, by comparing the last changed date of an input button with the time interval set by the corresponding input text.
+
+Each chore has 4 states: Overdue, To Do Soon, Normal, and Done. When a chore is selected, it will reset the last done time to the current moment, and clear any Overdue or To Do Soon status and replace it with Done until the end of the day.
+
+Change the amount of days to count since the chore is last done by long pressing a chore card to bring up the more-info card. Put any numbers for the amount of days, and put "-1" if the chore is only done as needed.
+
+<img width="302" alt="HA Chore List - Counter" src="https://user-images.githubusercontent.com/4341881/177015564-9d2e9843-8ab8-45c2-ba01-433aca9190fb.png">
 
 ## How to set up your own
 
@@ -193,3 +197,81 @@ Finally, add the list of chores to your dashboard. The `auto-entities` frontend 
 Refresh your dashboard, and your chore list is complete.
 
 ## How to set up a summary of chores
+
+Create template sensors to count the number of chores to be done:
+
+```yaml
+template:
+
+- trigger:
+    - platform: homeassistant
+      event: start
+    - platform: event
+      event_type: event_template_reloaded
+    - platform: time_pattern
+      minutes: "/5"
+    - platform: state
+      entity_id:
+        - group.chores
+  sensor:
+
+    - name: Chores Done
+      unit_of_measurement: "Tasks"
+      state: "OK"
+      attributes:
+        entities: >
+          {%- set chore_done = namespace(entities=[]) -%}
+          {%- for chore in expand('group.chores') -%}
+            {%- if (chore.state != 'unknown') -%}
+              {%- set input = chore.entity_id|regex_replace(find='input_button', replace='input_text') -%}
+              {%- set diff = ( as_timestamp(now()) - as_timestamp(chore.state) ) / 60 / 60 / 24 %}
+              {%- set due = states(input)|float(-1) -%}
+              {%- if (diff < 1) and (as_datetime(chore.state).day == now().day) -%}
+                {%- set chore_done.entities = chore_done.entities + [chore.entity_id] -%}
+              {%- endif -%}
+            {%- endif %}
+          {%- endfor -%}
+          {{ chore_done.entities }}
+
+    - name: Chores To Do
+      state: "OK"
+      attributes:
+        entities: >
+          {%- set chore_todo = namespace(entities=[]) -%}
+          {%- for chore in expand('group.chores') -%}
+            {%- if (chore.state != 'unknown') -%}
+              {%- set input = chore.entity_id|regex_replace(find='input_button', replace='input_text') -%}
+              {%- set diff = ( as_timestamp(now()) - as_timestamp(chore.state) ) / 60 / 60 / 24 %}
+              {%- set due = states(input)|float(-1) -%}
+              {%- if due > 0 -%}
+                {%- if (due < diff) -%}
+                {%- else -%}
+                  {%- if (due < diff + (due / 4)) -%}{%- set chore_todo.entities = chore_todo.entities + [chore.entity_id] -%}{%- endif -%}
+                {%- endif -%}
+              {%- endif -%}
+            {%- endif %}
+          {%- endfor -%}
+          {{ chore_todo.entities }}
+
+    - name: Chores Overdue
+      state: "OK"
+      attributes:
+        entities: >
+          {%- set chore_overdue = namespace(entities=[]) -%}
+          {%- for chore in expand('group.chores') -%}
+            {%- if (chore.state != 'unknown') -%}
+              {%- set input = chore.entity_id|regex_replace(find='input_button', replace='input_text') -%}
+              {%- set diff = ( as_timestamp(now()) - as_timestamp(chore.state) ) / 60 / 60 / 24 %}
+              {%- set due = states(input)|float(-1) -%}
+              {%- if due > 0 -%}
+                {%- if (due < diff) -%}
+                  {%- set chore_overdue.entities = chore_overdue.entities + [chore.entity_id] -%}
+                {%- endif -%}
+              {%- endif -%}
+            {%- endif %}
+          {%- endfor -%}
+          {{ chore_overdue.entities }}
+```
+
+
+
