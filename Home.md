@@ -89,9 +89,9 @@ Astropheric Weather Chart</td>
 
 
 ### Responsive Design - Make it Versatile
-Grid reflows depending on screen width and device type. Since I use the dashboard in multiple form factors, the design needs to fit everything.
+Grid columns reflow depending on screen width and device type. Since I use the dashboard in multiple form factors, the design needs to fit everything.
 
-
+![The dashboard in many different sizes on many different screens.](https://user-images.githubusercontent.com/4341881/177017856-a0dc2761-6ea6-4a41-a135-50cb0d3f9071.png)
 
 ### Live Tiles - Make it Tidy
 
