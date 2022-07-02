@@ -29,6 +29,8 @@ Change the amount of days to count since the chore is last done by long pressing
 
 ## How to set up
 
+**Difficulty Level**: Intermediate. Some basic coding skills required.
+
 Since this involves coding, use a code editor such as the [Studio Code Server add-on for Home Assistant](https://github.com/hassio-addons/addon-vscode/blob/main/vscode/DOCS.md).
 
 First, install `button-card` to your frontend: https://github.com/custom-cards/button-card
@@ -218,13 +220,13 @@ Finally, add the list of chores to your dashboard. The `auto-entities` frontend 
 - type: 'custom:auto-entities'
   filter:
     include:
-      - group: group.chore_plants
+      - group: group.chores
         options:
           type: 'custom:button-card'
           template: chore_card
  card:
    type: entities
-   title: Plants
+   title: Chores
 ```
 
 Refresh your dashboard, and your chore list is complete.
