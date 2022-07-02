@@ -101,7 +101,7 @@ chore_card:
       } else { return 'As needed &bull; Last done ' + doneStr }
     ]]]
   custom_fields:
-    badge: &field-chore-badge |
+    badge: |
       [[[
         if ((variables.diff < 2) && (variables.last_done.getDay() == variables.now.getDay())) { return 'Done' }
         if (variables.due > 0) {
