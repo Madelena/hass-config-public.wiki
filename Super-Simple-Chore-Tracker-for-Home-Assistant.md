@@ -27,11 +27,13 @@ Change the amount of days to count since the chore is last done by long pressing
 
 <img width="302" alt="HA Chore List - Counter" src="https://user-images.githubusercontent.com/4341881/177015564-9d2e9843-8ab8-45c2-ba01-433aca9190fb.png">
 
-## How to set up your own
+## How to set up
+
+Since this involves coding, use a code editor such as the [Studio Code Server add-on for Home Assistant](https://github.com/hassio-addons/addon-vscode/blob/main/vscode/DOCS.md).
 
 First, install `button-card` to your frontend: https://github.com/custom-cards/button-card
 
-Create the list of chores in a YAML file, such as `chores.yaml`:
+Create the list of chores in a `chores.yaml` and save it in the same folder as your `configurations.yaml`:
 
 ```yaml
 chore_clean_kitchen_sink:     # A unique ID for the chore
@@ -45,7 +47,7 @@ chore_clean_kitchen_stove:
   icon: mdi:stove
 ```
 
-In `configuration.yaml`, include the `chores.yaml` file in `configuration.yaml`:
+In `configuration.yaml`, include the `chores.yaml` file in `configuration.yaml` by adding these two lines:
 
 ```yaml
 input_button: !include config/chores.yaml
