@@ -8,7 +8,12 @@ I made it the simplest way I could with what I knew back then since I didn't kno
 
 This is designed for **recurring chores with *soft* deadlines**, as in "X amount of days since it was last done". Like watering plants, I can't do it on a strict daily or weekly schedule - I will end up overwatering it. The best I can do is to monitor the condition and do it as needed, but I should be notified if it has been a while since it was last done.
 
-Here's the thing - a little bit on the natures of chores. Every household has their own 'laws' on when chores should be done, and there isn't a one-size-fits-all chore solution as far as I can find: Recurring chores with hard deadlines (e.g. "Get the exterminator every July 1st"), which is better handled by a calendar; one time tasks (e.g. "Fix overflowing basement toilet") which is better handled by a To Do list app; habits which requires a task done within a hard regular interval (e.g. "Weight training every week") which is better handled by habit apps; or collaborative chores with multiple people involved (e.g. "Refurnish the entire kitchen together") which in my opinion a Trello board is better suited.
+Here's the thing - a little bit on the natures of chores. Every household has their own 'laws' on when chores should be done, and there isn't a one-size-fits-all chore solution as far as I can find: 
+
+* Recurring chores with hard deadlines (e.g. "Get the exterminator every July 1st"), which is better handled by a calendar;
+* One time tasks (e.g. "Fix overflowing basement toilet") which is better handled by a To Do list app;
+* Habits which requires a task done within a hard regular interval (e.g. "Weight training every week") which is better handled by habit apps; or
+* Collaborative chores with multiple people involved (e.g. "Refurnish the entire kitchen together") which in my opinion a Trello board is better suited.
 
 I also don't care who did a chore, so all I needed to know is whether I haven't done a chore for too long. There are no assignees function in this tracker.
 
