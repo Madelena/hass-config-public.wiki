@@ -1,6 +1,6 @@
 # My Home Assistant Config
 
-## Maximalist Dashboard
+## The Maximalist Dashboard
 
 This is a redacted version of my personal dashboard configuration for [Home Assistant](https://www.home-assistant.io/), an open source home automation server that integrates nearly 2000 existing IoT services into one powerful, private, and unified user interface.
 
