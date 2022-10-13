@@ -1,4 +1,4 @@
-## Required Resource Modules
+## Requirements
 
 Here is the list of modules that are used for this dashboard:
 
@@ -7,6 +7,9 @@ Here is the list of modules that are used for this dashboard:
 - `button-card` handles the layouts of each slide within a slideshow or an app.
 - `mini-graph-card` handles the graphs in a slide or a tile.
 - Mushroom cards are used in the Badge area.
+
+[Metrology](https://github.com/Madelena/Metrology-for-Hass) is the theme for the dashboard.
+
 
 ## UI Structure
 
