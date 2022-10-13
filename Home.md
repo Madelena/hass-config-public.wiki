@@ -23,8 +23,9 @@ It uses my own [Metrology theme](https://github.com/Madelena/Metrology-for-Hass)
 
 - [The Maximalist Dashboard](#the-maximalist-dashboard)
   - [Screenshots Tour ↗](https://github.com/Madelena/hass-config-public/wiki/Views-and-Cards)
-- [The Ambient Dashboard]
-  - [Screenshots Tour ↗]
+- [The Ambient Dashboard](#the-ambient-dashboard)
+  - [Screenshots Tour ↗](https://github.com/Madelena/hass-config-public/wiki/Ambient-Dashboard-Views)
+  - [How it works ↗](https://github.com/Madelena/hass-config-public/wiki/Ambient-Dashboard:-How-It-Works)
 - [Features](#features)
 - [How to Install](#how-to-install)
 - [Specifications ↗](https://github.com/Madelena/hass-config-public/wiki/Specifications) - Hardware, Ecosystem, List of Integrations, etc.
