@@ -33,6 +33,9 @@ Each **App** is a view that is composed of:
 │
 ├─ configuration.yaml - Configuration of Lovelace
 ├─ lovelace-dashboards.yaml - Configurations of all dashboards
+├─ lovelace-resources.yaml - List of all dashboard resource modules
+├─ /www
+│  └─ swipe-card.js - A modified version of swiper card that is required for this dashboard
 └─ /ui
   ├─ ui-smartdisplays.yaml - Configuration of the Ambient Dashboard
   ├─ /smartdisplays
@@ -44,12 +47,25 @@ Each **App** is a view that is composed of:
   │  │  └─ Other yaml files contain the App views
   │  └─ slides.yaml - The list of all the slides in chronological order
   ├─ /templates
-  │  ├─ /button-card
-  │  │  ├─ slideshow.yaml
-  │  │  └─ live-tiles.yaml
-  │  └─ decluttering-card.yaml - Contains the Mini Graph Tile
+  │  └─ /button-card
+  │     ├─ slideshow.yaml
+  │     └─ live-tiles.yaml
   └─ /shared - Cards that are shared between all dashboards
      ├─ /cards
      └─ /columns - A collection of cards
 ```
 
+## Slide Structure
+
+Each slide is one big `button-card`.
+
+Here is a list of available templates for use with `button-card`:
+- `slide_basic`: The base slide layout that must be included in each slide before combining it with other templates.
+- `slide_with_state_unit`: Displays the unit of measurement nicely.
+- `slide_with_big_state`: Displays big text for the entity state. Great for displaying numbers.
+- `slide_with_colored_on_state`: If the entity state is "on", the slide will be colored with the theme color.
+- `slide_with_colored_conditional`: If the `condition` variable is true, the slide will be colored with the theme color.
+- `slide_with_picture`: Displays a classy slowly sliding background.
+- `slide_with_graph`: Displays a graph on the slide.
+- `slide_with_live_camera`: Displays a live camera feed on the slide background.
+- `slide_with_weather_forecast`: Displays the next 4 day or hour of weather forecast in a table.
