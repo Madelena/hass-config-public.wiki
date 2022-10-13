@@ -1,5 +1,3 @@
-The base YAML for the dashboard is `/ui/ui-smartdisplays.yaml`.
-
 ## Dashboard Resource Modules
 
 Here is the list of modules that are used for this dashboard:
