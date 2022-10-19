@@ -6,19 +6,25 @@
 ### Start Menu
 
 
-### Lights App
-
-
 ### Chores App
 
 
+### Lights App
+
+
 ### Music App
+
+
+### TV App
 
 
 ### Power Usage App
 
 
 ### Weather App
+
+
+### Commute App
 
 
 
